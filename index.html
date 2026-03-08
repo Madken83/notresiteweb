@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Royal Air Maroc</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+  <header class="hero">
+    <div class="header-top">
+      <img src="oneworld.jpg" alt="OneWorld" class="logo">
+      <nav class="top-nav">
+        <a href="#destinations" class="nav-btn">Destinations</a>
+        <a href="#flotte" class="nav-btn">Flotte</a>
+        <a href="#safari-flyer" class="nav-btn">Safari Flyer</a>
+        <a href="#information" class="nav-btn">Information</a>
+        <a href="#explorer" class="nav-btn">Explorer</a>
+        <a href="https://www.royalairmaroc.com/ma-fr" target="_blank" class="nav-btn">Site officiel</a>
+      </nav>
+      <div class="header-right">
+        <div class="language-dropdown">
+          <button class="lang-btn">FR &#9662;</button>
+          <ul class="lang-list">
+            <li><a href="#">Arabe</a></li>
+            <li><a href="#">Anglais</a></li>
+            <li><a href="#">Espagnol</a></li>
+          </ul>
+        </div>
+        <a href="#inscription" class="signup-btn">S'inscrire</a>
+      </div>
+    </div>
+
+    <div class="billetterie-overlay">
+      <div class="billetterie-container">
+        <div class="tabs">
+          <button class="tab-btn active">Réservation</button>
+          <button class="tab-btn">Gérer / Enregistrement</button>
+          <button class="tab-btn">Statut du vol</button>
+        </div>
+
+        <form class="booking-form">
+          <div class="trip-type">
+            <label><input type="radio" name="trip" checked> Aller-retour</label>
+            <label><input type="radio" name="trip"> Aller simple</label>
+            <label><input type="radio" name="trip"> Multi-city</label>
+          </div>
+
+          <div class="fields">
+            <div class="field">
+              <label>Origine</label>
+              <select>
+                <option>Casablanca, Maroc (CMN)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Destination</label>
+              <select required>
+                <option value="">Sélectionnez une destination</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Dates</label>
+              <input type="date">
+            </div>
+
+            <div class="field">
+              <label>Passagers / Cabine</label>
+              <select>
+                <option>1 Passager / Economy</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Code promotionnel</label>
+              <input type="text" placeholder="Ajouter un code promo">
+            </div>
+
+            <div class="field checkbox">
+              <label><input type="checkbox"> Acheter avec mes miles</label>
+            </div>
+          </div>
+
+          <button type="submit" class="btn search-btn">Rechercher des vols</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <section id="destinations">
+    <h2>Nos destinations populaires</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="geneve.jpg" alt="Genève">
+        <div class="info">
+          <h3>Genève</h3>
+          <p>À partir de 4000 MAD</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="bordeaux.jpg" alt="Bordeaux">
+        <div class="info">
+          <h3>Bordeaux</h3>
+          <p>À partir de 3900 MAD</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="beyrouth.jpg" alt="Beyrouth">
+        <div class="info">
+          <h3>Beyrouth</h3>
+          <p>À partir de 4200 MAD</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="abidjan.jpg" alt="Abidjan">
+        <div class="info">
+          <h3>Abidjan</h3>
+          <p>À partir de 4600 MAD</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="flotte">
+    <h2>Notre flotte</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="737MAX8.JPG" alt="Boeing 737 MAX 8">
+        <div class="info">
+          <h3>Boeing 737 MAX 8</h3>
+          <p>Nombre d'avions: 14</p>
+          <p>Sièges: 156 / 189</p>
+          <p>Longueur (m): 40</p>
+          <p>Altitude de croisière (m): 11000</p>
+          <p>Vitesse de croisière (km/h): 850</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="7879.JPG" alt="Boeing 787-9 Dreamliner">
+        <div class="info">
+          <h3>Boeing 787-9 Dreamliner</h3>
+          <p>Nombre d'avions: 6</p>
+          <p>Sièges: 302 / 320</p>
+          <p>Longueur (m): 63</p>
+          <p>Altitude de croisière (m): 13100</p>
+          <p>Vitesse de croisière (km/h): 902</p>
+          <p>Capacité en combustible (l): 126900</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="7878.JPG" alt="Boeing 787-800 Dreamliner">
+        <div class="info">
+          <h3>Boeing 787-800 Dreamliner</h3>
+          <p>Nombre d'avions: 5</p>
+          <p>Sièges: 274</p>
+          <p>Longueur (m): 56</p>
+          <p>Altitude de croisière (m): 13000</p>
+          <p>Vitesse de croisière (km/h): 900</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="EMBR190.JPG" alt="Embraer 190">
+        <div class="info">
+          <h3>Embraer 190</h3>
+          <p>Nombre d'avions: 4</p>
+          <p>Sièges: 96</p>
+          <p>Longueur (m): 36</p>
+          <p>Altitude de croisière (m): 12500</p>
+          <p>Vitesse de croisière (km/h): 845</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="CARGO.JPG" alt="Boeing 767-300 Cargo">
+        <div class="info">
+          <h3>Boeing 767-300 Cargo</h3>
+          <p>Nombre d'avions: 1</p>
+          <p>Sièges: 0</p>
+          <p>Longueur (m): 71</p>
+          <p>Altitude de croisière (m): 11000</p>
+          <p>Vitesse de croisière (km/h): 900</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="ATR72.JPG" alt="ATR72-600">
+        <div class="info">
+          <h3>ATR72-600</h3>
+          <p>Nombre d'avions: 6</p>
+          <p>Sièges: 70</p>
+          <p>Longueur (m): 27</p>
+          <p>Altitude de croisière (m): 7500</p>
+          <p>Vitesse de croisière (km/h): 450</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="7378.JPG" alt="Boeing 737-800">
+        <div class="info">
+          <h3>Boeing 737-800</h3>
+          <p>Nombre d'avions: 28</p>
+          <p>Sièges: 159</p>
+          <p>Longueur (m): 42</p>
+          <p>Altitude de croisière (m): 11000</p>
+          <p>Vitesse de croisière (km/h): 850</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="safari-flyer">
+    <div class="safari-container">
+      <div class="safari-text">
+        <h2>Safari Flyer</h2>
+        <p>
+          Découvrez nos offres Safari Flyer pour explorer les plus beaux paysages
+          du Maroc et d’Afrique. Profitez de vols confortables et d’expériences
+          uniques pour observer la faune et la nature.
+        </p>
+        <a href="https://www.royalairmaroc.com/ma-fr/inscription" target="_blank" class="btn">En savoir plus</a>
+      </div>
+      <div class="safari-image">
+        <img src="Safar fyler.JPG" alt="Safari Flyer">
+      </div>
+    </div>
+  </section>
+
+  <section id="download-app">
+    <h2>Notre application</h2>
+    <div class="download-cards">
+      <div class="download-card">
+        <div class="download-text">
+          <h3>Téléchargez notre application</h3>
+          <p>
+            Découvrez un monde de commodité avec notre application ! Que vous recherchiez 
+            des offres personnalisées, une assistance client rapide ou une expérience 
+            utilisateur parfaite. Ne manquez pas ça !
+          </p>
+          <div class="app-buttons">
+            <a href="#" target="_blank"><img src="appstore.jpg" alt="App Store"></a>
+            <a href="#" target="_blank"><img src="google.jpg" alt="Google Play"></a>
+          </div>
+        </div>
+        <div class="download-image">
+          <img src="IPHONE.JPG" alt="Application Screenshot">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3>Destinations</h3>
+        <div class="dropdown-footer">
+          <ul class="dest-list">
+            <li>Vols vers Istanbul</li>
+            <li>Vols vers Bruxelles</li>
+            <li>Vols vers Barcelone</li>
+            <li>Vols vers Madrid</li>
+            <li>Vols vers Londres</li>
+            <li>Vols vers Genève</li>
+            <li>Vols vers Amsterdam</li>
+            <li>Vols vers Milan</li>
+            <li>Vols vers Bologne</li>
+            <li>Vols vers Malaga</li>
+            <li>Vols vers Francfort</li>
+            <li>Vols vers Rome</li>
+            <li>Vols vers Lisbonne</li>
+            <li>Vols domestiques</li>
+            <li>Vols vers Agadir</li>
+            <li>Vols vers Casablanca</li>
+            <li>Vols vers Dakhla</li>
+            <li>Vols vers Ouarzazate</li>
+            <li>Vols vers Rabat</li>
+            <li>Vols vers Tetouan</li>
+            <li>Vols vers Tanger</li>
+            <li>Vols vers Oujda</li>
+            <li>Vols vers Fès</li>
+            <li>Vols vers Laayoune</li>
+            <li>Vols vers Nador</li>
+            <li>Vers la France</li>
+            <li>Vols vers Paris</li>
+            <li>Vols vers Marseille</li>
+            <li>Vols vers Lyon</li>
+            <li>Vols vers Nice</li>
+            <li>Vols vers Toulouse</li>
+            <li>Vols vers Bordeaux</li>
+            <li>Vols vers Nantes</li>
+            <li>Vers l'Afrique</li>
+            <li>Vols vers Dakar</li>
+            <li>Vols vers Abidjan</li>
+            <li>Vols vers Bamako</li>
+            <li>Vols vers Conakry</li>
+            <li>Vols vers Paris</li>
+            <li>Vols vers Banjul</li>
+            <li>Vols vers Bangui</li>
+            <li>Vols vers Brazzaville</li>
+            <li>Vols vers Ouagadougou</li>
+            <li>Vols vers Lomé</li>
+            <li>Vols vers Nouakchot</li>
+            <li>Vols vers Lagos</li>
+            <li>Vols vers Kinshasa</li>
+            <li>Vols vers Tunis</li>
+            <li>Vols vers Cairo</li>
+            <li>Vols vers Accra</li>
+            <li>Vols vers Malabo</li>
+            <li>Vols vers Monrovia</li>
+            <li>Vols vers Niamey</li>
+            <li>Vols vers Douala</li>
+            <li>Vols vers Yaoundé</li>
+            <li>Vers le reste du Monde</li>
+            <li>Vols vers Riyadh</li>
+            <li>Vols vers Montréal</li>
+            <li>Vols vers New York</li>
+            <li>Vols vers Washington</li>
+            <li>Vols vers Miami</li>
+            <li>Vols vers Jeddah</li>
+            <li>Vols vers Doha</li>
+            <li>Vols vers Dubai</li>
+            <li>Vols vers Pékin</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>Aide</h3>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Conditions générales</a></li>
+          <li><a href="#">Politique de confidentialité</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Rechercher sur notre site web</h3>
+        <div class="search-container">
+          <input type="text" placeholder="Tapez ici...">
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>Fait par Ghali Zaarati, Yasser El Boussairi, Sophia Bouad, Yannis Asli</p>
+    </div>
+  </footer>
+
+</body>
+</html>
